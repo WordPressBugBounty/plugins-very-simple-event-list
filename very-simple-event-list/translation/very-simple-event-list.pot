@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: VS Event List\n"
-"POT-Creation-Date: 2026-08-19 20:13+0200\n"
+"POT-Creation-Date: 2026-11-18 08:34+0100\n"
 "PO-Revision-Date: 2015-09-10 13:41+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -24,12 +24,12 @@ msgid "Field type %s not supported."
 msgstr ""
 
 #. Plugin Name of the plugin/theme
-#: vsel-options.php:9 vsel-options.php:1558 vsel-widget.php:11
+#: vsel-options.php:9 vsel-options.php:1669 vsel-widget.php:11
 #: vsel-widget.php:24
 msgid "VS Event List"
 msgstr ""
 
-#: vsel-options.php:16 vsel-options.php:1561
+#: vsel-options.php:16 vsel-options.php:1672
 msgid "General"
 msgstr ""
 
@@ -51,7 +51,7 @@ msgstr ""
 #: vsel-options.php:197 vsel-options.php:200 vsel-options.php:232
 #: vsel-options.php:256 vsel-options.php:289 vsel-options.php:292
 #: vsel-options.php:295 vsel-options.php:306 vsel-options.php:324
-#: vsel-options.php:852 vsel-options.php:1165 vsel-options.php:1389
+#: vsel-options.php:876 vsel-options.php:1189 vsel-options.php:1413
 #: vsel.php:257
 msgid "Date"
 msgstr ""
@@ -59,7 +59,7 @@ msgstr ""
 #: vsel-options.php:30 vsel-options.php:33 vsel-options.php:48
 #: vsel-options.php:137 vsel-options.php:170 vsel-options.php:235
 #: vsel-options.php:265 vsel-options.php:309 vsel-options.php:333
-#: vsel-options.php:897 vsel-options.php:1210 vsel-options.php:1434
+#: vsel-options.php:921 vsel-options.php:1234 vsel-options.php:1458
 #: vsel.php:297 vsel.php:463
 msgid "Time"
 msgstr ""
@@ -82,8 +82,8 @@ msgstr ""
 
 #: vsel-options.php:51 vsel-options.php:140 vsel-options.php:176
 #: vsel-options.php:238 vsel-options.php:271 vsel-options.php:312
-#: vsel-options.php:339 vsel-options.php:920 vsel-options.php:1233
-#: vsel-options.php:1457 vsel-variables-global.php:94 vsel.php:300
+#: vsel-options.php:339 vsel-options.php:944 vsel-options.php:1257
+#: vsel-options.php:1481 vsel-variables-global.php:110 vsel.php:300
 #: vsel.php:466
 msgid "Location"
 msgstr ""
@@ -108,14 +108,14 @@ msgstr ""
 msgid "Revisions"
 msgstr ""
 
-#: vsel-options.php:70 vsel-options.php:1562
+#: vsel-options.php:70 vsel-options.php:1673
 msgid "Page"
 msgstr ""
 
 #: vsel-options.php:72 vsel-options.php:75 vsel-options.php:78
 #: vsel-options.php:280 vsel-options.php:283 vsel-options.php:286
-#: vsel-options.php:728 vsel-options.php:732 vsel-options.php:1064
-#: vsel-options.php:1068 vsel-options.php:1312 vsel-options.php:1316
+#: vsel-options.php:752 vsel-options.php:756 vsel-options.php:1088
+#: vsel-options.php:1092 vsel-options.php:1336 vsel-options.php:1340
 #: vsel.php:179
 msgid "Event details"
 msgstr ""
@@ -134,13 +134,13 @@ msgid "Featured image"
 msgstr ""
 
 #: vsel-options.php:114 vsel-options.php:155 vsel-options.php:215
-#: vsel-options.php:253 vsel-options.php:729 vsel-options.php:1065
-#: vsel-options.php:1313
+#: vsel-options.php:253 vsel-options.php:753 vsel-options.php:1089
+#: vsel-options.php:1337
 msgid "Event info"
 msgstr ""
 
 #: vsel-options.php:117 vsel-options.php:179 vsel-options.php:218
-#: vsel-options.php:274 vsel-options.php:925 vsel-options.php:1238
+#: vsel-options.php:274 vsel-options.php:949 vsel-options.php:1262
 #: vsel-variables-page.php:109 vsel-variables-widget.php:99
 msgid "Read more"
 msgstr ""
@@ -151,7 +151,7 @@ msgstr ""
 
 #: vsel-options.php:125 vsel-options.php:146 vsel-options.php:226
 #: vsel-options.php:244 vsel-options.php:303 vsel-options.php:318
-#: vsel-options.php:357 vsel-options.php:1499
+#: vsel-options.php:357 vsel-options.php:1523
 msgid "Event category"
 msgstr ""
 
@@ -170,47 +170,47 @@ msgid "More info link"
 msgstr ""
 
 #: vsel-options.php:164 vsel-options.php:259 vsel-options.php:327
-#: vsel-options.php:867 vsel-options.php:1180 vsel-options.php:1404
+#: vsel-options.php:891 vsel-options.php:1204 vsel-options.php:1428
 #: vsel.php:241 vsel.php:260 vsel.php:460
 msgid "Start date"
 msgstr ""
 
 #: vsel-options.php:167 vsel-options.php:262 vsel-options.php:330
-#: vsel-options.php:882 vsel-options.php:1195 vsel-options.php:1419
+#: vsel-options.php:906 vsel-options.php:1219 vsel-options.php:1443
 #: vsel.php:241 vsel.php:262 vsel.php:461
 msgid "End date"
 msgstr ""
 
 #: vsel-options.php:173 vsel-options.php:268 vsel-options.php:336
-#: vsel-options.php:902 vsel-options.php:1215 vsel-options.php:1439
+#: vsel-options.php:926 vsel-options.php:1239 vsel-options.php:1463
 #: vsel-variables-page.php:102 vsel-variables-single.php:66
 #: vsel-variables-widget.php:92 vsel.php:294
 msgid "All-day event"
 msgstr ""
 
-#: vsel-options.php:183 vsel-options.php:1563
+#: vsel-options.php:183 vsel-options.php:1674
 msgid "Widget"
 msgstr ""
 
 #: vsel-options.php:278 vsel-options.php:345 vsel-options.php:348
-#: vsel-options.php:1466 vsel-options.php:1474 vsel-options.php:1564
+#: vsel-options.php:1490 vsel-options.php:1498 vsel-options.php:1675
 msgid "Single event"
 msgstr ""
 
-#: vsel-options.php:343 vsel-options.php:1565
+#: vsel-options.php:343 vsel-options.php:1676
 msgid "Default WP pages"
 msgstr ""
 
-#: vsel-options.php:351 vsel-options.php:354 vsel-options.php:1482
-#: vsel-options.php:1491
+#: vsel-options.php:351 vsel-options.php:354 vsel-options.php:1506
+#: vsel-options.php:1515
 msgid "Post type archive"
 msgstr ""
 
-#: vsel-options.php:360 vsel-options.php:1507
+#: vsel-options.php:360 vsel-options.php:1531
 msgid "Search results"
 msgstr ""
 
-#: vsel-options.php:364 vsel-options.php:1566
+#: vsel-options.php:364 vsel-options.php:1677
 msgid "Feed"
 msgstr ""
 
@@ -222,352 +222,391 @@ msgstr ""
 msgid "iCal"
 msgstr ""
 
-#: vsel-options.php:380
+#: vsel-options.php:376 vsel-options.php:644 vsel-options.php:984
+#: vsel-options.php:1306 vsel-options.php:1678
+msgid "Icon"
+msgstr ""
+
+#: vsel-options.php:378 vsel-options.php:381
+msgid "Top"
+msgstr ""
+
+#: vsel-options.php:384 vsel-options.php:387
+msgid "Bottom"
+msgstr ""
+
+#: vsel-options.php:390
+msgid "Year"
+msgstr ""
+
+#: vsel-options.php:393
+msgid "Month"
+msgstr ""
+
+#: vsel-options.php:396
+msgid "Day"
+msgstr ""
+
+#: vsel-options.php:404
 msgid ""
 "Settings for block, shortcode and default WP pages (except for the single "
 "event page)."
 msgstr ""
 
-#: vsel-options.php:386
+#: vsel-options.php:410
 msgid "Event details are displayed on top (full width)."
 msgstr ""
 
-#: vsel-options.php:392
+#: vsel-options.php:416
 msgid "Title and featured image are handled by your theme."
 msgstr ""
 
-#: vsel-options.php:398
+#: vsel-options.php:422
 msgid "The plugin hooks into the default WP pages that are listed below."
 msgstr ""
 
-#: vsel-options.php:399
+#: vsel-options.php:423
 msgid "Support for the single event page is needed."
 msgstr ""
 
-#: vsel-options.php:400
+#: vsel-options.php:424
 msgid ""
 "Support for the other pages is added to make the plugin compatible with "
 "page builder plugins."
 msgstr ""
 
-#: vsel-options.php:401 vsel-options.php:742 vsel-options.php:1078
-#: vsel-options.php:1326
+#: vsel-options.php:425 vsel-options.php:766 vsel-options.php:1102
+#: vsel-options.php:1350
 msgid "Events on default WP pages are not ordered by event date."
 msgstr ""
 
-#: vsel-options.php:410
+#: vsel-options.php:434
 msgid "Do not delete events and plugin settings from the database."
 msgstr ""
 
-#: vsel-options.php:434
+#: vsel-options.php:458
 msgid "One date field instead of start date and end date."
 msgstr ""
 
-#: vsel-options.php:435
+#: vsel-options.php:459
 msgid "Resaving an existing event will reset start date and end date."
 msgstr ""
 
-#: vsel-options.php:443
+#: vsel-options.php:467
 msgid "One time field instead of start time and end time."
 msgstr ""
 
-#: vsel-options.php:444
+#: vsel-options.php:468
 msgid "This will disable automatic ordering by time."
 msgstr ""
 
-#: vsel-options.php:445
+#: vsel-options.php:469
 msgid "Resaving an existing event will reset start time and end time."
 msgstr ""
 
-#: vsel-options.php:453
+#: vsel-options.php:477
 msgid "Hide equal start time and end time in frontend."
 msgstr ""
 
-#: vsel-options.php:485 vsel-options.php:493 vsel-options.php:501
-#: vsel-options.php:509
+#: vsel-options.php:509 vsel-options.php:517 vsel-options.php:525
+#: vsel-options.php:533
 msgid "Disable column in dashboard."
 msgstr ""
 
-#: vsel-options.php:510
+#: vsel-options.php:534
 msgid ""
 "This column displays your custom order for events that have the same date."
 msgstr ""
 
-#: vsel-options.php:511
+#: vsel-options.php:535
 msgid ""
 "Custom order can be handy when automatic ordering by time is disabled."
 msgstr ""
 
-#: vsel-options.php:520 vsel-options.php:529 vsel-options.php:1483
-#: vsel-options.php:1518 vsel-options.php:1534
+#: vsel-options.php:544 vsel-options.php:553 vsel-options.php:1507
+#: vsel-options.php:1542 vsel-options.php:1558
 #, php-format
 msgid "Resave the %s after changing this."
 msgstr ""
 
-#: vsel-options.php:520 vsel-options.php:529 vsel-options.php:1483
-#: vsel-options.php:1518 vsel-options.php:1534
+#: vsel-options.php:544 vsel-options.php:553 vsel-options.php:1507
+#: vsel-options.php:1542 vsel-options.php:1558
 msgid "Permalink"
 msgstr ""
 
-#: vsel-options.php:537
+#: vsel-options.php:561
 msgid "Disable events and event categories on the menu page."
 msgstr ""
 
-#: vsel-options.php:545
+#: vsel-options.php:569
 msgid "Activate revisions for events."
 msgstr ""
 
-#: vsel-options.php:555 vsel-options.php:577 vsel-options.php:591
-#: vsel-options.php:622 vsel-options.php:661 vsel-options.php:676
-#: vsel-options.php:688 vsel-options.php:710 vsel-options.php:732
-#: vsel-options.php:753 vsel-options.php:942 vsel-options.php:962
-#: vsel-options.php:1003 vsel-options.php:1016 vsel-options.php:1027
-#: vsel-options.php:1049 vsel-options.php:1068 vsel-options.php:1251
-#: vsel-options.php:1274 vsel-options.php:1284 vsel-options.php:1316
-#: vsel-options.php:1549
+#: vsel-options.php:579 vsel-options.php:601 vsel-options.php:615
+#: vsel-options.php:646 vsel-options.php:685 vsel-options.php:700
+#: vsel-options.php:712 vsel-options.php:734 vsel-options.php:756
+#: vsel-options.php:777 vsel-options.php:966 vsel-options.php:986
+#: vsel-options.php:1027 vsel-options.php:1040 vsel-options.php:1051
+#: vsel-options.php:1073 vsel-options.php:1092 vsel-options.php:1275
+#: vsel-options.php:1298 vsel-options.php:1308 vsel-options.php:1340
+#: vsel-options.php:1573 vsel-options.php:1640 vsel-options.php:1650
+#: vsel-options.php:1660
 #, php-format
 msgid "Default value is %s."
 msgstr ""
 
-#: vsel-options.php:556 vsel-options.php:689 vsel-options.php:1028
-#: vsel-options.php:1252
+#: vsel-options.php:580 vsel-options.php:713 vsel-options.php:1052
+#: vsel-options.php:1276
 msgid "This is the width and set as a percentage."
 msgstr ""
 
-#: vsel-options.php:557 vsel-options.php:578
+#: vsel-options.php:581 vsel-options.php:602
 msgid ""
 "Event details are full width when event info and featured image are hidden."
 msgstr ""
 
-#: vsel-options.php:565 vsel-options.php:1260
+#: vsel-options.php:589 vsel-options.php:1284
 msgid "Display on top (full width)."
 msgstr ""
 
-#: vsel-options.php:566 vsel-options.php:1261
+#: vsel-options.php:590 vsel-options.php:1285
 msgid "This will override the width from above."
 msgstr ""
 
-#: vsel-options.php:574 vsel-options.php:577 vsel-options.php:659
-#: vsel-options.php:999 vsel-options.php:1269 vsel-options.php:1274
+#: vsel-options.php:598 vsel-options.php:601 vsel-options.php:683
+#: vsel-options.php:1023 vsel-options.php:1293 vsel-options.php:1298
 msgid "Align left"
 msgstr ""
 
-#: vsel-options.php:575 vsel-options.php:658 vsel-options.php:661
-#: vsel-options.php:998 vsel-options.php:1003 vsel-options.php:1270
+#: vsel-options.php:599 vsel-options.php:682 vsel-options.php:685
+#: vsel-options.php:1022 vsel-options.php:1027 vsel-options.php:1294
 msgid "Align right"
 msgstr ""
 
-#: vsel-options.php:592 vsel-options.php:943
+#: vsel-options.php:616 vsel-options.php:967
 msgid "This tag is being used for the title."
 msgstr ""
 
-#: vsel-options.php:593 vsel-options.php:602 vsel-options.php:611
-#: vsel-options.php:662 vsel-options.php:679 vsel-options.php:690
-#: vsel-options.php:699 vsel-options.php:711 vsel-options.php:720
-#: vsel-options.php:754 vsel-options.php:763 vsel-options.php:820
-#: vsel-options.php:837
+#: vsel-options.php:617 vsel-options.php:626 vsel-options.php:635
+#: vsel-options.php:686 vsel-options.php:703 vsel-options.php:714
+#: vsel-options.php:723 vsel-options.php:735 vsel-options.php:744
+#: vsel-options.php:778 vsel-options.php:787 vsel-options.php:844
+#: vsel-options.php:861
 msgid "This does not affect events on default WP pages."
 msgstr ""
 
-#: vsel-options.php:601
+#: vsel-options.php:625
 msgid "Display on top (outside event details)."
 msgstr ""
 
-#: vsel-options.php:610 vsel-options.php:650 vsel-options.php:698
-#: vsel-options.php:951 vsel-options.php:990 vsel-options.php:1036
+#: vsel-options.php:634 vsel-options.php:674 vsel-options.php:722
+#: vsel-options.php:975 vsel-options.php:1014 vsel-options.php:1060
 msgid "Link to the event page."
 msgstr ""
 
-#: vsel-options.php:619 vsel-options.php:622 vsel-options.php:750
-#: vsel-options.php:753 vsel-options.php:959 vsel-options.php:962
-#: vsel-options.php:1281 vsel-options.php:1284
+#: vsel-options.php:643 vsel-options.php:646 vsel-options.php:774
+#: vsel-options.php:777 vsel-options.php:983 vsel-options.php:986
+#: vsel-options.php:1305 vsel-options.php:1308
 msgid "Label"
 msgstr ""
 
-#: vsel-options.php:620 vsel-options.php:960 vsel-options.php:1282
-msgid "Icon"
-msgstr ""
-
-#: vsel-options.php:623 vsel-options.php:963 vsel-options.php:1285
+#: vsel-options.php:647 vsel-options.php:987 vsel-options.php:1309
 msgid "Display date label or icon."
 msgstr ""
 
-#: vsel-options.php:631 vsel-options.php:971 vsel-options.php:1293
+#: vsel-options.php:655 vsel-options.php:995 vsel-options.php:1317
 msgid "Display date icon next to other event details."
 msgstr ""
 
-#: vsel-options.php:632 vsel-options.php:972 vsel-options.php:1294
+#: vsel-options.php:656 vsel-options.php:996 vsel-options.php:1318
 msgid "Date icon must be active."
 msgstr ""
 
-#: vsel-options.php:633 vsel-options.php:973 vsel-options.php:1295
+#: vsel-options.php:657 vsel-options.php:997 vsel-options.php:1319
 msgid "Date must not be hidden."
 msgstr ""
 
-#: vsel-options.php:641 vsel-options.php:981 vsel-options.php:1303
+#: vsel-options.php:665 vsel-options.php:1005 vsel-options.php:1327
 msgid "Combine start date and end date in one label."
 msgstr ""
 
-#: vsel-options.php:642 vsel-options.php:982 vsel-options.php:1304
+#: vsel-options.php:666 vsel-options.php:1006 vsel-options.php:1328
 msgid "This does not affect the date icons."
 msgstr ""
 
-#: vsel-options.php:670 vsel-options.php:676 vsel-options.php:1010
-#: vsel-options.php:1016
+#: vsel-options.php:694 vsel-options.php:700 vsel-options.php:1034
+#: vsel-options.php:1040
 msgid "Post thumbnail"
 msgstr ""
 
-#: vsel-options.php:671 vsel-options.php:1011
+#: vsel-options.php:695 vsel-options.php:1035
 msgid "Full"
 msgstr ""
 
-#: vsel-options.php:672 vsel-options.php:1012
+#: vsel-options.php:696 vsel-options.php:1036
 msgid "Large"
 msgstr ""
 
-#: vsel-options.php:673 vsel-options.php:1013
+#: vsel-options.php:697 vsel-options.php:1037
 msgid "Medium"
 msgstr ""
 
-#: vsel-options.php:674 vsel-options.php:1014
+#: vsel-options.php:698 vsel-options.php:1038
 msgid "Small"
 msgstr ""
 
-#: vsel-options.php:677 vsel-options.php:1017
+#: vsel-options.php:701 vsel-options.php:1041
 msgid "This size is being used as source for the featured image."
 msgstr ""
 
-#: vsel-options.php:678 vsel-options.php:1018
+#: vsel-options.php:702 vsel-options.php:1042
 msgid "The size of the post thumbnail may vary by theme."
 msgstr ""
 
-#: vsel-options.php:707 vsel-options.php:710 vsel-options.php:1044
-#: vsel-options.php:1049
+#: vsel-options.php:731 vsel-options.php:734 vsel-options.php:1068
+#: vsel-options.php:1073
 msgid "All"
 msgstr ""
 
-#: vsel-options.php:708 vsel-options.php:1045
+#: vsel-options.php:732 vsel-options.php:1069
 msgid "Summary"
 msgstr ""
 
-#: vsel-options.php:719 vsel-options.php:1056
+#: vsel-options.php:743 vsel-options.php:1080
 msgid "Display read more link after event info."
 msgstr ""
 
-#: vsel-options.php:730 vsel-options.php:762 vsel-options.php:771
-#: vsel-options.php:779 vsel-options.php:787 vsel-options.php:795
+#: vsel-options.php:754 vsel-options.php:786 vsel-options.php:795
 #: vsel-options.php:803 vsel-options.php:811 vsel-options.php:819
-#: vsel-options.php:828 vsel-options.php:836 vsel-options.php:1066
-#: vsel-options.php:1086 vsel-options.php:1094 vsel-options.php:1102
+#: vsel-options.php:827 vsel-options.php:835 vsel-options.php:843
+#: vsel-options.php:852 vsel-options.php:860 vsel-options.php:1090
 #: vsel-options.php:1110 vsel-options.php:1118 vsel-options.php:1126
 #: vsel-options.php:1134 vsel-options.php:1142 vsel-options.php:1150
-#: vsel-options.php:1314 vsel-options.php:1334 vsel-options.php:1342
-#: vsel-options.php:1350 vsel-options.php:1358 vsel-options.php:1366
-#: vsel-options.php:1374
+#: vsel-options.php:1158 vsel-options.php:1166 vsel-options.php:1174
+#: vsel-options.php:1338 vsel-options.php:1358 vsel-options.php:1366
+#: vsel-options.php:1374 vsel-options.php:1382 vsel-options.php:1390
+#: vsel-options.php:1398
 msgid "Hide"
 msgstr ""
 
-#: vsel-options.php:733 vsel-options.php:1069 vsel-options.php:1317
+#: vsel-options.php:757 vsel-options.php:1093 vsel-options.php:1341
 msgid "Where to display the custom fields."
 msgstr ""
 
-#: vsel-options.php:741 vsel-options.php:1077 vsel-options.php:1325
+#: vsel-options.php:765 vsel-options.php:1101 vsel-options.php:1349
 msgid "Link to the category page."
 msgstr ""
 
-#: vsel-options.php:751
+#: vsel-options.php:775
 msgid "Numeric"
 msgstr ""
 
-#: vsel-options.php:843 vsel-options.php:1156 vsel-options.php:1380
+#: vsel-options.php:867 vsel-options.php:1180 vsel-options.php:1404
 #: vsel-variables-page.php:87 vsel-variables-single.php:51
 #: vsel-variables-widget.php:77
 #, php-format
 msgid "Date: %s"
 msgstr ""
 
-#: vsel-options.php:852 vsel-options.php:867 vsel-options.php:882
-#: vsel-options.php:897 vsel-options.php:920 vsel-options.php:1165
-#: vsel-options.php:1180 vsel-options.php:1195 vsel-options.php:1210
-#: vsel-options.php:1233 vsel-options.php:1389 vsel-options.php:1404
-#: vsel-options.php:1419 vsel-options.php:1434 vsel-options.php:1457
+#: vsel-options.php:876 vsel-options.php:891 vsel-options.php:906
+#: vsel-options.php:921 vsel-options.php:944 vsel-options.php:1189
+#: vsel-options.php:1204 vsel-options.php:1219 vsel-options.php:1234
+#: vsel-options.php:1257 vsel-options.php:1413 vsel-options.php:1428
+#: vsel-options.php:1443 vsel-options.php:1458 vsel-options.php:1481
 #, php-format
 msgid "Use %1$s to display the %2$s variable."
 msgstr ""
 
-#: vsel-options.php:858 vsel-options.php:1171 vsel-options.php:1395
+#: vsel-options.php:882 vsel-options.php:1195 vsel-options.php:1419
 #: vsel-variables-page.php:91 vsel-variables-single.php:55
 #: vsel-variables-widget.php:81
 #, php-format
 msgid "Start date: %s"
 msgstr ""
 
-#: vsel-options.php:873 vsel-options.php:1186 vsel-options.php:1410
+#: vsel-options.php:897 vsel-options.php:1210 vsel-options.php:1434
 #: vsel-variables-page.php:95 vsel-variables-single.php:59
 #: vsel-variables-widget.php:85
 #, php-format
 msgid "End date: %s"
 msgstr ""
 
-#: vsel-options.php:888 vsel-options.php:1201 vsel-options.php:1425
+#: vsel-options.php:912 vsel-options.php:1225 vsel-options.php:1449
 #: vsel-variables-page.php:99 vsel-variables-single.php:63
 #: vsel-variables-widget.php:89
 #, php-format
 msgid "Time: %s"
 msgstr ""
 
-#: vsel-options.php:911 vsel-options.php:1224 vsel-options.php:1448
+#: vsel-options.php:935 vsel-options.php:1248 vsel-options.php:1472
 #: vsel-variables-page.php:106 vsel-variables-single.php:70
 #: vsel-variables-widget.php:96
 #, php-format
 msgid "Location: %s"
 msgstr ""
 
-#: vsel-options.php:1466 vsel-options.php:1482
+#: vsel-options.php:1490 vsel-options.php:1506
 #, php-format
 msgid "Disable support for the %s page."
 msgstr ""
 
-#: vsel-options.php:1474 vsel-options.php:1491 vsel-options.php:1499
-#: vsel-options.php:1507
+#: vsel-options.php:1498 vsel-options.php:1515 vsel-options.php:1523
+#: vsel-options.php:1531
 #, php-format
 msgid "Disable support for the %s template."
 msgstr ""
 
-#: vsel-options.php:1516 vsel-options.php:1532
+#: vsel-options.php:1540 vsel-options.php:1556
 msgid "Activate feed."
 msgstr ""
 
-#: vsel-options.php:1517
+#: vsel-options.php:1541
 msgid "This feed contains upcoming events."
 msgstr ""
 
-#: vsel-options.php:1517
+#: vsel-options.php:1541
 msgid "For settings"
 msgstr ""
 
-#: vsel-options.php:1517 vsel-options.php:1591 vsel-widget.php:50
+#: vsel-options.php:1541 vsel-options.php:1706 vsel-widget.php:50
 msgid "click here"
 msgstr ""
 
-#: vsel-options.php:1523 vsel-options.php:1539
+#: vsel-options.php:1547 vsel-options.php:1563
 #, php-format
 msgid "Subscribe with URL %s."
 msgstr ""
 
-#: vsel-options.php:1533
+#: vsel-options.php:1557
 msgid "This feed contains upcoming and past events."
 msgstr ""
 
-#: vsel-options.php:1550
+#: vsel-options.php:1574
 msgid "Number of events in iCal feed (from future to past)."
 msgstr ""
 
-#: vsel-options.php:1590
+#: vsel-options.php:1584 vsel-options.php:1598 vsel-options.php:1612
+#: vsel-options.php:1626
+msgid "Reset"
+msgstr ""
+
+#: vsel-options.php:1589 vsel-options.php:1617
+msgid "Background"
+msgstr ""
+
+#: vsel-options.php:1603 vsel-options.php:1631
+msgid "Text"
+msgstr ""
+
+#: vsel-options.php:1641 vsel-options.php:1651 vsel-options.php:1661
+msgid "Font size set as a percentage."
+msgstr ""
+
+#: vsel-options.php:1705
 msgid "You can also use attributes to customize your event list."
 msgstr ""
 
-#: vsel-options.php:1591 vsel-widget.php:50
+#: vsel-options.php:1706 vsel-widget.php:50
 msgid "For info and available attributes"
 msgstr ""
 
@@ -597,7 +636,7 @@ msgstr ""
 msgid "Error: please reset time."
 msgstr ""
 
-#: vsel-variables-global.php:106 vsel.php:314
+#: vsel-variables-global.php:122 vsel.php:314
 msgid "More info"
 msgstr ""
 

@@ -1,7 +1,7 @@
 === VS Event List ===
 Contributors: Guido07111975
-Version: 20.4
-Stable tag: 20.4
+Version: 20.5
+Stable tag: 20.5
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires PHP: 7.4
@@ -186,15 +186,6 @@ In most cases, the PHP file "single" is being used for the single event page. Th
 
 Create a duplicate of the file "single" and rename it "single-event". Then add this file to your (child) theme folder and customize it to your needs.
 
-= Can I change the colors of the date icon? =
-You can use page Additional CSS of the Customizer for your custom styling.
-
-Examples:
-
-Change background and text color of whole icon: `.vsel-start-icon, .vsel-end-icon {background:#eee; color:#f26535;}`
-
-Change background and text color of top part: `.vsel-day-top, .vsel-month-top {background:#f26535; color:#eee;}`
-
 = Why does the location map not display properly? =
 Plugin has been tested with Google Maps and OpenStreetMap.
 
@@ -262,6 +253,10 @@ Please open a topic in the WordPress.org support forum for this plugin.
 
 
 == Changelog ==
+= Version 20.5 =
+* New: settings to style the date icon
+* Updated condition to detect ClassicPress
+
 = Version 20.4 =
 * New: display location link in your event details
 * This could be a link to Google Maps or OpenStreetMap
@@ -300,9 +295,6 @@ Please open a topic in the WordPress.org support forum for this plugin.
 * New: location field accepts line breaks
 * Minor changes in code
 
-= Version 19.5 =
-* New: setting to link date label and date icon to single event page
-
 For all versions please check file changelog.
 
 
@@ -324,3 +316,4 @@ For all versions please check file changelog.
 15. Settings page (dashboard)
 16. Settings page (dashboard)
 17. Settings page (dashboard)
+18. Settings page (dashboard)

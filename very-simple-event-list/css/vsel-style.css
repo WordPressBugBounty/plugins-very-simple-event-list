@@ -45,11 +45,9 @@
 
 /* Event details - date icon */
 .vsel-meta-date-icon {line-height:1.5;}
-.vsel-start-icon, .vsel-end-icon {display:inline-block; margin:0 10px 0 0; background:#f8f8f8; color:#333; text-align:center;}
+.vsel-start-icon, .vsel-end-icon {display:inline-block; margin:0 10px 0 0; text-align:center;}
 .vsel-start-icon a, .vsel-start-icon a:hover, .vsel-end-icon a, .vsel-end-icon a:hover {text-decoration:none !important; color:inherit !important;}
 .vsel-day, .vsel-month, .vsel-year {display:block; padding:2px 15px;}
-.vsel-year {font-size:0.8em;}
-.vsel-day-top, .vsel-month-top {background:#333; color:#fff;}
 
 /* Event details - date icon next to other event details */
 .vsel-meta-combine {}

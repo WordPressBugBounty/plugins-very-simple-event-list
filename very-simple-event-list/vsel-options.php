@@ -371,6 +371,30 @@ function vsel_admin_init() {
 
 	add_settings_field( 'vsel-field-93', esc_html__( 'iCal', 'very-simple-event-list' ), 'vsel_field_callback_93', 'vsel-feed', 'vsel-feed-section' );
 	register_setting( 'vsel-feed-options', 'vsel-setting-93', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	// Icon section
+	add_settings_section( 'vsel-icon-section', esc_html__( 'Icon', 'very-simple-event-list' ), '', 'vsel-icon' );
+
+	add_settings_field( 'vsel-field-113', esc_html__( 'Top', 'very-simple-event-list' ), 'vsel_field_callback_113', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-113', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-114', esc_html__( 'Top', 'very-simple-event-list' ), 'vsel_field_callback_114', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-114', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-115', esc_html__( 'Bottom', 'very-simple-event-list' ), 'vsel_field_callback_115', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-115', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-116', esc_html__( 'Bottom', 'very-simple-event-list' ), 'vsel_field_callback_116', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-116', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-117', esc_html__( 'Year', 'very-simple-event-list' ), 'vsel_field_callback_117', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-117', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-118', esc_html__( 'Month', 'very-simple-event-list' ), 'vsel_field_callback_118', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-118', array( 'sanitize_callback' => 'sanitize_text_field' ) );
+
+	add_settings_field( 'vsel-field-119', esc_html__( 'Day', 'very-simple-event-list' ), 'vsel_field_callback_119', 'vsel-icon', 'vsel-icon-section' );
+	register_setting( 'vsel-icon-options', 'vsel-setting-119', array( 'sanitize_callback' => 'sanitize_text_field' ) );
 }
 add_action( 'admin_init', 'vsel_admin_init' );
 
@@ -1551,6 +1575,93 @@ function vsel_field_callback_93() {
 	<?php
 }
 
+// icon section - field callbacks
+function vsel_field_callback_113() {
+	$value = get_option( 'vsel-setting-113' );
+	if ( empty( $value ) ) {
+		$value = '#333333';
+	}
+	$value_submit = __( 'Reset', 'very-simple-event-list' );
+	?>
+	<script>function reset113(value){document.getElementById("vsel-setting-113").value="#333333";}</script>
+	<input type="color" maxlength="10" id="vsel-setting-113" name="vsel-setting-113" style="min-height:40px;" value="<?php echo esc_attr( $value ); ?>" />
+	<input type="button" class="button button-secondary" onclick="reset113()" value="<?php echo esc_attr( $value_submit ); ?>">
+	<p><?php esc_html_e( 'Background', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_114() {
+	$value = get_option( 'vsel-setting-114' );
+	if ( empty( $value ) ) {
+		$value = '#ffffff';
+	}
+	$value_submit = __( 'Reset', 'very-simple-event-list' );
+	?>
+	<script>function reset114(value){document.getElementById("vsel-setting-114").value="#ffffff";}</script>
+	<input type="color" maxlength="10" id="vsel-setting-114" name="vsel-setting-114" style="min-height:40px;" value="<?php echo esc_attr( $value ); ?>" />
+	<input type="button" class="button button-secondary" onclick="reset114()" value="<?php echo esc_attr( $value_submit ); ?>">
+	<p><?php esc_html_e( 'Text', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_115() {
+	$value = get_option( 'vsel-setting-115' );
+	if ( empty( $value ) ) {
+		$value = '#f8f8f8';
+	}
+	$value_submit = __( 'Reset', 'very-simple-event-list' );
+	?>
+	<script>function reset115(value){document.getElementById("vsel-setting-115").value="#f8f8f8";}</script>
+	<input type="color" maxlength="10" id="vsel-setting-115" name="vsel-setting-115" style="min-height:40px;" value="<?php echo esc_attr( $value ); ?>" />
+	<input type="button" class="button button-secondary" onclick="reset115()" value="<?php echo esc_attr( $value_submit ); ?>">
+	<p><?php esc_html_e( 'Background', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_116() {
+	$value = get_option( 'vsel-setting-116' );
+	if ( empty( $value ) ) {
+		$value = '#333333';
+	}
+	$value_submit = __( 'Reset', 'very-simple-event-list' );
+	?>
+	<script>function reset116(value){document.getElementById("vsel-setting-116").value="#333333";}</script>
+	<input type="color" maxlength="10" id="vsel-setting-116" name="vsel-setting-116" style="min-height:40px;" value="<?php echo esc_attr( $value ); ?>" />
+	<input type="button" class="button button-secondary" onclick="reset116()" value="<?php echo esc_attr( $value_submit ); ?>">
+	<p><?php esc_html_e( 'Text', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_117() {
+	$value = get_option( 'vsel-setting-117' );
+	$placeholder = '100';
+	?>
+	<label><input type="number" size="10" min="50" max="500" name="vsel-setting-117" placeholder="<?php echo esc_attr( $placeholder ); ?>" value="<?php echo esc_attr( $value ); ?>" />
+	<?php /* translators: %s: default value for this variable. */ printf( esc_html__( 'Default value is %s.', 'very-simple-event-list' ), '100' ); ?></label>
+	<p><?php esc_html_e( 'Font size set as a percentage.', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_118() {
+	$value = get_option( 'vsel-setting-118' );
+	$placeholder = '100';
+	?>
+	<label><input type="number" size="10" min="50" max="500" name="vsel-setting-118" placeholder="<?php echo esc_attr( $placeholder ); ?>" value="<?php echo esc_attr( $value ); ?>" />
+	<?php /* translators: %s: default value for this variable. */ printf( esc_html__( 'Default value is %s.', 'very-simple-event-list' ), '100' ); ?></label>
+	<p><?php esc_html_e( 'Font size set as a percentage.', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
+function vsel_field_callback_119() {
+	$value = get_option( 'vsel-setting-119' );
+	$placeholder = '100';
+	?>
+	<label><input type="number" size="10" min="50" max="500" name="vsel-setting-119" placeholder="<?php echo esc_attr( $placeholder ); ?>" value="<?php echo esc_attr( $value ); ?>" />
+	<?php /* translators: %s: default value for this variable. */ printf( esc_html__( 'Default value is %s.', 'very-simple-event-list' ), '100' ); ?></label>
+	<p><?php esc_html_e( 'Font size set as a percentage.', 'very-simple-event-list' ); ?></p>
+	<?php
+}
+
 // display admin options page
 function vsel_options_page() {
 ?>
@@ -1564,6 +1675,7 @@ function vsel_options_page() {
 		<a href="?page=vsel&tab=single_options" class="nav-tab <?php echo $active_tab == 'single_options' ? 'nav-tab-active' : ''; ?>"><?php esc_html_e( 'Single event', 'very-simple-event-list' ); ?></a>
 		<a href="?page=vsel&tab=pages_options" class="nav-tab <?php echo $active_tab == 'pages_options' ? 'nav-tab-active' : ''; ?>"><?php esc_html_e( 'Default WP pages', 'very-simple-event-list' ); ?></a>
 		<a href="?page=vsel&tab=feed_options" class="nav-tab <?php echo $active_tab == 'feed_options' ? 'nav-tab-active' : ''; ?>"><?php esc_html_e( 'Feed', 'very-simple-event-list' ); ?></a>
+		<a href="?page=vsel&tab=icon_options" class="nav-tab <?php echo $active_tab == 'icon_options' ? 'nav-tab-active' : ''; ?>"><?php esc_html_e( 'Icon', 'very-simple-event-list' ); ?></a>
 	</h2>
 	<form action="options.php" method="POST">
 		<?php if ( $active_tab == 'general_options' ) {
@@ -1581,9 +1693,12 @@ function vsel_options_page() {
 		} elseif ( $active_tab == 'pages_options' ) {
 			settings_fields( 'vsel-pages-options' );
 			do_settings_sections( 'vsel-pages' );
-		} else {
+		} elseif ( $active_tab == 'feed_options' ) {
 			settings_fields( 'vsel-feed-options' );
 			do_settings_sections( 'vsel-feed' );
+		} else {
+			settings_fields( 'vsel-icon-options' );
+			do_settings_sections( 'vsel-icon' );
 		}
 		submit_button(); ?>
 	</form>

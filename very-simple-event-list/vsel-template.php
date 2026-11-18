@@ -42,27 +42,27 @@ if ( $list_id == 'page' ) {
 			if ( $vsel_date_type == 'icon' ) {
 				if ( ( $vsel_date_format == 'j F Y' ) || ( $vsel_date_format == 'd/m/Y' ) || ( $vsel_date_format == 'd-m-Y' ) ) {
 					$output .= '<div class="vsel-meta-date-icon vsel-meta-combined-date-icon">';
-					$output .= '<div class="vsel-start-icon">';
+					$output .= '<div class="vsel-start-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-day vsel-day-top">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-day vsel-day-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month" style="'.esc_attr( $icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
-					$output .= '<div class="vsel-end-icon">';
+					$output .= '<div class="vsel-end-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-day vsel-day-top">'.wp_date( 'j', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month">'.wp_date( 'M', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-day vsel-day-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month" style="'.esc_attr( $icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
 					$output .= '</div>';
 				} else {
 					$output .= '<div class="vsel-meta-date-icon vsel-meta-combined-date-icon">';
-					$output .= '<div class="vsel-start-icon">';
+					$output .= '<div class="vsel-start-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-month vsel-month-top">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-month vsel-month-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day" style="'.esc_attr( $icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
-					$output .= '<div class="vsel-end-icon">';
+					$output .= '<div class="vsel-end-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-month vsel-month-top">'.wp_date( 'M', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day">'.wp_date( 'j', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-month vsel-month-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day" style="'.esc_attr( $icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $end_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
 					$output .= '</div>';
@@ -98,17 +98,17 @@ if ( $list_id == 'page' ) {
 			if ( $vsel_date_type == 'icon' ) {
 				if ( ( $vsel_date_format == 'j F Y' ) || ( $vsel_date_format == 'd/m/Y' ) || ( $vsel_date_format == 'd-m-Y' ) ) {
 					$output .= '<div class="vsel-meta-date-icon vsel-meta-single-date-icon">';
-					$output .= '<div class="vsel-start-icon">';
+					$output .= '<div class="vsel-start-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-day vsel-day-top">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-day vsel-day-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-month" style="'.esc_attr( $icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
 					$output .= '</div>';
 				} else {
 					$output .= '<div class="vsel-meta-date-icon vsel-meta-single-date-icon">';
-					$output .= '<div class="vsel-start-icon">';
+					$output .= '<div class="vsel-start-icon" style="'.esc_attr( $icon_css ).'">';
 					$output .= $vsel_date_before;
-					$output .= '<span class="vsel-month vsel-month-top">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
+					$output .= '<span class="vsel-month vsel-month-top" style="'.esc_attr( $icon_css_top.$icon_css_font_size_month ).'">'.wp_date( 'M', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-day" style="'.esc_attr( $icon_css_font_size_day ).'">'.wp_date( 'j', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span><span class="vsel-year" style="'.esc_attr( $icon_css_font_size_year ).'">'.wp_date( 'Y', esc_attr( $start_date_timestamp ), $utc_timezone ).'</span>';
 					$output .= $vsel_date_after;
 					$output .= '</div>';
 					$output .= '</div>';

@@ -63,6 +63,22 @@ $disable_category_template = get_option( 'vsel-setting-40' );
 $disable_post_type_template = get_option( 'vsel-setting-43' );
 $disable_search_template = get_option( 'vsel-setting-41' );
 
+// get settings for date icon
+$icon_background_color_top = get_option( 'vsel-setting-113', '#333333' );
+$icon_text_color_top = get_option( 'vsel-setting-114', '#ffffff' );
+$icon_background_color = get_option( 'vsel-setting-115', '#f8f8f8' );
+$icon_text_color = get_option( 'vsel-setting-116', '#333333' );
+$icon_font_size_year = empty( get_option( 'vsel-setting-117' ) ) ? '100' : get_option( 'vsel-setting-117' );
+$icon_font_size_month = empty( get_option( 'vsel-setting-118' ) ) ? '100' : get_option( 'vsel-setting-118' );
+$icon_font_size_day = empty( get_option( 'vsel-setting-119' ) ) ? '100' : get_option( 'vsel-setting-119' );
+
+// set css for date icon
+$icon_css = 'background:'.esc_attr( $icon_background_color ).';color:'.esc_attr( $icon_text_color ).';';
+$icon_css_top = 'background:'.esc_attr( $icon_background_color_top ).';color:'.esc_attr( $icon_text_color_top ).';';
+$icon_css_font_size_year = 'font-size:'.$icon_font_size_year.'%;';
+$icon_css_font_size_month = 'font-size:'.$icon_font_size_month.'%;';
+$icon_css_font_size_day = 'font-size:'.$icon_font_size_day.'%;';
+
 // get event details
 $start_date_timestamp = get_post_meta( get_the_ID(), 'event-start-date', true );
 $end_date_timestamp = get_post_meta( get_the_ID(), 'event-date', true );

@@ -1,5 +1,9 @@
 == Changelog VS Event List ==
 
+= Version 20.5 =
+* New: settings to style the date icon
+* Updated condition to detect ClassicPress
+
 = Version 20.4 =
 * New: display location link in your event details
 * This could be a link to Google Maps or OpenStreetMap
