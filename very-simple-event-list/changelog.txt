@@ -1,5 +1,9 @@
 == Changelog VS Event List ==
 
+= Version 20.6 =
+* Fix: escaping content
+* Thank you VulnCheck
+
 = Version 20.5 =
 * New: settings to style the date icon
 * Updated condition to detect ClassicPress

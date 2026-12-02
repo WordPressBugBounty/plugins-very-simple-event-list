@@ -1,12 +1,12 @@
 === VS Event List ===
 Contributors: Guido07111975
-Version: 20.5
-Stable tag: 20.5
+Version: 20.6
+Stable tag: 20.6
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires PHP: 7.4
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Tags: event, events, event list, event manager, classicpress
 
 
@@ -152,7 +152,7 @@ The date picker in the editor is using the date format from your browser.
 
 You can change the date and time format for the frontend of your website via the settings page. You can also change the date format by using an attribute.
 
-The date icon only supports 2 date formats: "day-month-year" (30 Jan 2016) and "year-month-day" (2016 Jan 30).
+The date icon supports 2 date formats: "day-month-year" (30 Jan 2016) and "month-day-year" (Jan 30 2016).
 
 If your date format is not supported, it will be converted into 1 of the 2 formats above.
 
@@ -253,6 +253,10 @@ Please open a topic in the WordPress.org support forum for this plugin.
 
 
 == Changelog ==
+= Version 20.6 =
+* Fix: escaping content
+* Thank you VulnCheck
+
 = Version 20.5 =
 * New: settings to style the date icon
 * Updated condition to detect ClassicPress
@@ -286,13 +290,6 @@ Please open a topic in the WordPress.org support forum for this plugin.
 * Reverted the "Requires at least" version to 6.0
 
 = Version 19.7 =
-* Minor changes in code
-
-= Version 19.6 =
-* New: display location map in your event details
-* Added field in the editor for the iframe embed code
-* Plugin has been tested with Google Maps and OpenStreetMap
-* New: location field accepts line breaks
 * Minor changes in code
 
 For all versions please check file changelog.

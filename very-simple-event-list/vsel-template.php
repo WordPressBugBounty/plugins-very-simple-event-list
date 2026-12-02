@@ -285,7 +285,7 @@ if ( ( ( $list_id == 'page' ) || ( $list_id == 'template_support_all_content' ) 
 			if ( ( $list_id == 'page' ) || ( $list_id == 'widget' ) ) {
 				if ( $vsel_atts['event_info'] == 'summary' ) {
 					if ( ! empty( $custom_summary ) ) {
-						$output .= apply_filters( 'the_excerpt', $custom_summary );
+						$output .= apply_filters( 'the_excerpt', wp_kses_post( $custom_summary ) );
 					} else {
 						$output .= apply_filters( 'the_excerpt', get_the_excerpt() );
 					}
@@ -294,7 +294,7 @@ if ( ( ( $list_id == 'page' ) || ( $list_id == 'template_support_all_content' ) 
 				} else {
 					if ( $vsel_event_info == 'summary' ) {
 						if ( ! empty( $custom_summary ) ) {
-							$output .= apply_filters( 'the_excerpt', $custom_summary );
+							$output .= apply_filters( 'the_excerpt', wp_kses_post( $custom_summary ) );
 						} else {
 							$output .= apply_filters( 'the_excerpt', get_the_excerpt() );
 						}
